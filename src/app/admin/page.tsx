@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { LayoutDashboard, home, Building2, Users, PieChart, Settings, LogOut, Bell, Search } from "lucide-react";
+import { LayoutDashboard, Home, Building2, Users, PieChart, Settings, LogOut, Bell, Search } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
