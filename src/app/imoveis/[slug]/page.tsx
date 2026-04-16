@@ -6,7 +6,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import { MOCK_PROPERTIES } from "@/lib/mock-data";
-import { formatCurrency, getWhatsAppUrl } from "@/lib/utils";
+import { formatCurrency, getWhatsAppLink } from "@/lib/utils";
 import { Bed, Bath, Car, Maximize2, MapPin, Calendar, CheckCircle2, Share2, Heart, ArrowLeft, Send } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
@@ -15,7 +15,8 @@ export default function PropertyDetailsPage() {
   const { slug } = useParams();
   const property = MOCK_PROPERTIES.find((p) => p.slug === slug) || MOCK_PROPERTIES[0];
 
-  const whatsappUrl = getWhatsAppUrl(
+  const whatsappUrl = getWhatsAppLink(
+    "5541999317344",
     `Olá! Tenho interesse no imóvel: ${property.title} (Cod: ${property.code}). Poderia me passar mais informações?`
   );
 
